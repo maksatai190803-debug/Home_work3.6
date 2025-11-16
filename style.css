@@ -1,0 +1,35 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #9741f2, #4e8bf5);
+    font-family: Arial, sans-serif;
+}
+
+
+.container {
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background: #fa9af5;
+}
+h1 {
+    font-size: 48px;
+}
+
+textarea {
+    width: 95%;
+    height: 100px;
+    padding: 10px;
+    font-size: 24px;
+    resize: none;
+}
+
+.counters {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 26px;
+}
